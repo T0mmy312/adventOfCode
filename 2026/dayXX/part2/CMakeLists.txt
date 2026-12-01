@@ -2,20 +2,20 @@ cmake_minimum_required(VERSION 3.20)
 
 # part library:
 add_library(day${DAY}-p2-lib
-    part2/src/part2.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/src/part2.cpp
 )
 
 target_include_directories(day${DAY}-p2-lib PUBLIC
-    part2/include
+    ${CMAKE_CURRENT_LIST_DIR}/include
 )
 
 target_link_libraries(day${DAY}-p2-lib
-    global
+    day${DAY}-global
 )
 
 # part executable:
 add_executable(day${DAY}-p2
-    part2/src/main.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/src/main.cpp
 )
 
 target_link_libraries(day${DAY}-p2
@@ -24,11 +24,11 @@ target_link_libraries(day${DAY}-p2
 
 # part test library:
 add_library(day${DAY}-p2-test-lib OBJECT
-    part2/test/test.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/test/test.cpp
 )
 
 target_include_directories(day${DAY}-p2-test-lib PUBLIC
-    tests/include
+    ${CMAKE_CURRENT_LIST_DIR}/../tests/include
 )
 
 target_link_libraries(day${DAY}-p2-test-lib
@@ -37,7 +37,7 @@ target_link_libraries(day${DAY}-p2-test-lib
 
 # part test executable:
 add_executable(day${DAY}-p2-test
-    tests/src/main.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/../tests/src/main.cpp
 )
 
 target_link_libraries(day${DAY}-p2-test
