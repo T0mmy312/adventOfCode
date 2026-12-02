@@ -14,14 +14,13 @@ namespace DAY::part2 {
 
         std::unordered_map<int, size_t> id_count;
         int id;
-        while (!file.eof()) {
-            file >> id;
-
+        while (file >> id) {
             size_t count = 0;
             if (id_count.contains(id))
                 count = id_count[id];
             id_count[id] = ++count;
         }
+        file.close();
 
         std::array<std::pair<int, size_t>, 3> least_ids({std::pair<int, size_t>(0, 0xFFFFFFFF)});
         for (std::pair<const int, size_t>& elem : id_count) {

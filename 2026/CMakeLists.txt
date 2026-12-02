@@ -2,6 +2,7 @@ cmake_minimum_required(VERSION 3.20)
 
 set(DAYS
     day01
+    day02
 )
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_LIST_DIR}/out)
@@ -30,9 +31,11 @@ foreach(DAY ${DAYS})
     file(APPEND ${AOC_MAIN} "#include <${DAY}/part2/include/part2.h>\n")
 endforeach()
 file(APPEND ${AOC_MAIN} "\nint main() {\n")
+file(APPEND ${AOC_MAIN} "\tSTART\n")
 foreach(DAY ${DAYS})
     file(APPEND ${AOC_MAIN} "\tPRINT_OUTPUT(${DAY}, \"${DAY}\", \"${CMAKE_CURRENT_LIST_DIR}/${DAY}/input/input.txt\");\n")
 endforeach()
+file(APPEND ${AOC_MAIN} "\tEND\n")
 file(APPEND ${AOC_MAIN} "}")
 
 add_executable(aoc-2026
