@@ -1,0 +1,16 @@
+#include <doctest.h>
+#include <part1.h>
+#include <string>
+
+TEST_CASE(P1_TEST_TEXT) {
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_1) == PART1_1_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_2) == PART1_2_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_3) == PART1_3_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_4) == PART1_4_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_5) == PART1_5_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_6) == PART1_6_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_7) == PART1_7_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_8) == PART1_8_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_9) == PART1_9_EXAMPLE_RES);
+    CHECK(DAY::part1::solve(EXAMPLE_INPUT_P1_10) == PART1_10_EXAMPLE_RES);
+}

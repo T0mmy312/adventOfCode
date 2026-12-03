@@ -10,7 +10,7 @@ namespace DAY::part2 {
         std::ifstream file(filepath);
 
         if (!file.good())
-            throw std::runtime_error("Could not read file!");
+            throw std::runtime_error("Couldn't open file!!");
 
         std::unordered_map<int, size_t> id_count;
         int id;
