@@ -25,6 +25,11 @@
 #define PRINT_OUTPUT(day, dayStr, input) \
     do { \
         std::cout << dayStr << ":" << '\n'; \
+        std::chrono::high_resolution_clock::time_point partStart = std::chrono::high_resolution_clock::now(); \
         PRINT_PART_OUTPUT(day, input, part1, "part1"); \
         PRINT_PART_OUTPUT(day, input, part2, "part2"); \
+        std::cout << "\ttook " \
+        << std::chrono::duration<float, std::milli>( \
+            std::chrono::high_resolution_clock::now() - partStart \
+        ).count() << "ms" << std::endl; \
     } while (0)
