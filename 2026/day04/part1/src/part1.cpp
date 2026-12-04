@@ -22,9 +22,8 @@ namespace DAY::part1 {
 
         size_t instructions = 0;
 
-        for (size_t bar = 0; bar < barcodes.size(); bar++) {
+        for (size_t bar = 0; bar < barcodes.size(); bar++)
             instructions += solveBarcode(barcodes[bar]);
-        }
 
         return instructions;
     }
