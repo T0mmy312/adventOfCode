@@ -5,6 +5,7 @@ set(DAYS
     day02
     day03
     day04
+    day05
 )
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_LIST_DIR}/out)
